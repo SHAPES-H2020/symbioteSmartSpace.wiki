@@ -46,7 +46,7 @@ _String hashField (only for SDEV)_
 
 * Regarding the field **symId **(i.e. the symbIoTe id), if this is the first time the Smart Device or IoT platform connects to symbIoTe, then it should be an empty field; the Innkeeper then responds with the symId that Smart Device or IoT platform  should re-use in future interactions with the symbIoTe ecosystem. 
 * **PluginId **and **pluginURL **are metadata used by the RAP. The pluginURL is the IP/path where the SSP RAP sends the request to the Smart Device or IoT platform gets the Observation data. 
-* **Roaming **indicates if the SDEV is a L3 or L4 device to the Innkeeper during the registration 
+* **Roaming **indicates if the SDEV is a L4 device to the Innkeeper during the registration. Roaming capability is only meaningful in case of smart devices.In case of the device is L3, the roaming is set to FALSe.
 * The field _dk1_ represents the current session key.
 * Regarding the **hashField **could be all 0 when the SmartDevice joins for the first time or o hashField = H(symId || previous dk1).
 
