@@ -11,9 +11,9 @@ SSP_DOMAIN_NAME = https://symbiote-ssp.intracom-telecom.com/
 
 symbIoTe Smart Devices are defined as entities with no relation to a specific IoT platform. They rely on the functions provided by the symbIoTe middleware in any SSP and need to be accessible from the symbIoTe Core and by any symbIoTe app. They are registered to symbIoTe Core (with the assistance of the Innkeeper), and are searchable through it. The applications can access them through SSP RAP if the application is in the Smart Space, or through the SSP’s RAP Gateway if the application is outside the Smart Space. Any standalone device capable of complying with the symbIoTe SSP interface for resource registration and resource access for observation can be considered an SDEV. 
 
-### **_6.3 Instructions for the implementation of the symAgent_**
+### **_3 Instructions for the implementation of the symAgent_**
 
-**1. IoT Platform**
+**3.1. IoT Platform**
 
 Platforms or Smart Devices (SDEVs) can request to be registered in a Smart Space (SSP) through InnKeeper. 
 An IoT platform calls the end point exposed by InnKeeper:
@@ -51,7 +51,7 @@ _String hashField (only for SDEV)_
 * Regarding the **hashField **could be all 0 when the SmartDevice joins for the first time or o hashField = H(symId || previous dk1).
 
 
-**2. IoT Platform, SDEV Unregistration procedure**
+**3.2. IoT Platform, SDEV Unregistration procedure**
 
 Platforms or Smart Devices (SDEVs) can request to remove their registration from Smart Space (SSP) through InnKeeper. 
 An IoT platform calls the end point exposed by InnKeeper:
@@ -67,7 +67,7 @@ where the domain name for the case of the SHAPES project is the following:
 **SSP_DOMAIN_NAME = https://symbiote-ssp.intracom-telecom.com/**
 
 
-**3. Resource Registration**
+**3.3 Resource Registration**
 
 IoT Platforms or Smart Devices (SDEVs) can request to register resources to Smart Space (SSP) through InnKeeper. 
 
