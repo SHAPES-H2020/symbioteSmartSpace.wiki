@@ -13,7 +13,7 @@ symbIoTe Smart Devices are defined as entities with no relation to a specific Io
 
 ### **_6.3 Instructions for the implementation of the symAgent_**
 
-**1. IoT Platform/SDEV Registration procedure**
+**1. IoT Platform**
 
 Platforms or Smart Devices (SDEVs) can request to be registered in a Smart Space (SSP) through InnKeeper. 
 An IoT platform calls the end point exposed by InnKeeper:
