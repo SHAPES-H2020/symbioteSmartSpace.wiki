@@ -7,7 +7,7 @@ The symbIoTe Smart Space consists of three main components; the _Innkeeper _(INK
 For the needs of the SHAPES project the smart space middleware has been deployed at the following url:
 SSP_DOMAIN_NAME = https://symbiote-ssp.intracom-telecom.com/
 
-### **_6.2 symbIoTe Smpart Device (SDEV)_**
+### **_2 symbIoTe Smart Device (SDEV)_**
 
 symbIoTe Smart Devices are defined as entities with no relation to a specific IoT platform. They rely on the functions provided by the symbIoTe middleware in any SSP and need to be accessible from the symbIoTe Core and by any symbIoTe app. They are registered to symbIoTe Core (with the assistance of the Innkeeper), and are searchable through it. The applications can access them through SSP RAP if the application is in the Smart Space, or through the SSP’s RAP Gateway if the application is outside the Smart Space. Any standalone device capable of complying with the symbIoTe SSP interface for resource registration and resource access for observation can be considered an SDEV. 
 
