@@ -1,4 +1,4 @@
-### **_1 Smpart Space (SSP)_**
+### **_1 Smart Space (SSP)_**
 
 A symbIoTe Smart Space (SSP) is an environment where one or more IoT platforms coexist, each of them providing some kind of service. Such environments are typically identified with physical locations, e.g. a smart residence space is bound to a house or building, but in the more general case we can extend the concept of SSP to a broader physical space (e.g. a smart campus or smart city). A Smart Space defines abstract boundaries for the IoT services and platforms it embraces, and acts as a sort of gateway from local resources to the rest of the symbIoTe ecosystem.
 
